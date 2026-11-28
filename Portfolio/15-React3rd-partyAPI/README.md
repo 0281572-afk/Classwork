@@ -1,9 +1,16 @@
-# React with API (local & 3rd party)
+# React + Vite
 
----
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-- Recreate the exercise we did in the previous entry of the portfolio, but now provide the information from a backend server.
-- Use React-bootstrap elements to do a reactive design
-- Now, on every card, instead of displaying the detail of the movie below the cards, redirect it to a new component that should be only displayed via react-router
-- Make sure that the like/dislike functionality is still working.
-- Also make sure that the user can still save the comments through different sessions; that is, make sure you save the entries in a Mongo instance.
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
